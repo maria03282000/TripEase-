@@ -1,0 +1,14 @@
+travel-copilot
+│
+├── index.html
+├── styles.css
+├── app.js
+├── firebase-config.js
+└── README.md
+cd path/to/travel-copilot
+git init
+git add .
+git commit -m "initial travel copilot app"
+git branch -M main
+git remote add origin https://github.com/yourusername/travel-copilot.git
+git push -u origin main
